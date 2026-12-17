@@ -1,0 +1,93 @@
+.app-container {
+  position: relative;
+  min-height: 100vh;
+}
+
+/* ---------- Landing page ---------- */
+.landing-page {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: opacity 0.5s ease;
+}
+
+/* Background image for the Paradise Nursery landing page */
+.background-image {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1920&q=80');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: brightness(0.45);
+  z-index: 0;
+}
+
+.landing-page .content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: 60px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 40px;
+  color: #fff;
+}
+
+.landing_content {
+  text-align: center;
+  max-width: 460px;
+}
+
+.landing_content h1 {
+  font-size: 3rem;
+  margin: 0 0 12px;
+}
+
+.landing_content p {
+  font-size: 1.3rem;
+  margin: 12px 0 28px;
+}
+
+.divider {
+  width: 80px;
+  height: 3px;
+  margin: 0 auto;
+  background-color: #84cc16;
+}
+
+.get-started-button {
+  padding: 14px 36px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+  background-color: #4caf50;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.get-started-button:hover {
+  background-color: #388e3c;
+}
+
+.landing-page.fade-out {
+  opacity: 0;
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+}
+
+/* ---------- Product list container ---------- */
+.product-list-container {
+  display: none;
+}
+
+.product-list-container.visible {
+  display: block;
+}
